@@ -54,18 +54,23 @@ Arduino IDE – Motor control and signal feedback handling
 
 GPS Module – Position tracking
 
+
 DC Motors – Dish orientation control
 
 📸 ![WhatsApp Image 2025-11-12 at 3 17 04 PM](https://github.com/user-attachments/assets/30aafdae-bf2c-4999-829f-711844ce761b)
 
-Dish mounted on the vehicle
 
-Captured satellite signal and quality measurement
-
-![WhatsApp Image 2025-11-12 at 3 11 08 PM](https://github.com/user-attachments/assets/33e07724-96b5-4cc0-b41f-6e1bc8fc9718)
-
+the Dish with arduino and all sensors
 ![WhatsApp Image 2025-11-12 at 3 17 41 PM](https://github.com/user-attachments/assets/7b8af249-5705-4eaf-9f8c-9478c4c583e6)
 ![WhatsApp Image 2025-11-12 at 3 17 58 PM](https://github.com/user-attachments/assets/a49012ab-9295-4a8b-a47b-a7f62ef38a54)
+
+Dish mounted on the vehicle
+![WhatsApp Image 2025-11-12 at 3 11 08 PM](https://github.com/user-attachments/assets/33e07724-96b5-4cc0-b41f-6e1bc8fc9718)
+Captured satellite signal and quality measurement
+
+
+
+![WhatsApp Image 2025-11-12 at 3 23 03 PM](https://github.com/user-attachments/assets/bf6c3f8e-d9d6-424e-9bc4-12038620c8bd)
 
 🔗 Dataset and Code
 
